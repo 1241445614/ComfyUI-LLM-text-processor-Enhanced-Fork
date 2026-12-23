@@ -63,7 +63,7 @@
 1. 将本仓库克隆到 ComfyUI 的 `custom_nodes` 目录：
    ```bash
    cd ComfyUI/custom_nodes
-   git clone https://github.com/你的用户名/ComfyUI-LLM-text-processor.git
+   git clone https://github.com/1241445614/ComfyUI-LLM-text-processor-Enhanced-Fork.git
    ```
 
 2. 安装依赖（如果尚未安装）：
